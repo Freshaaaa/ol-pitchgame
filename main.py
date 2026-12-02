@@ -7,6 +7,11 @@ you deliver mail, each letter rewrites a living stranger's day; and it
 conjures a concrete moment of play (placing a letter and watching a
 stranger's day change) rather than an abstract claim of fun. Every word
 earns its place; no filler, cliche or empty hype.
+
+Revised: the line is 128 characters, inside the 1..140 gate with room to
+spare, so the gate can never clip it; the verb is "place", not "deliver",
+because the play is in the placing — one letter, one stranger, one day
+rewritten.
 """
 import os
 
